@@ -9,7 +9,7 @@ Welcome to the Jordan-Ejercicio2 wiki!
 
 3. Mejor personaje de <a href="Pokemon">Pokemon</a>
 
-4. Mejor personaje del LoL
+4. Mejor personaje del <a href="LoL">LoL</a>
 
 5. Mejor personaje del Ow
 
