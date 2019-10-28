@@ -3,7 +3,7 @@ Welcome to the Jordan-Ejercicio2 wiki!
 <details>
 <summary>¿Que veremos en esta wiki?</summary>
 <br>
-1. Mejor personaje de Disney
+1. Mejor personaje de (Disney)[Disney]
 
 2. Mejor personaje de Dc
 
