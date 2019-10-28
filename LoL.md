@@ -5,7 +5,7 @@ Mejor personaje del LOL
 **Sipnosis**
 
 | Q| W           | E  |R|
-| ------------- |:-------------:| -----:| ----:|
+| :-------------: |:-------------:| :-----:| :----:|
 | ![q](https://ddragon.leagueoflegends.com/cdn/9.21.1/img/spell/RivenTriCleave.png) | ![W](https://ddragon.leagueoflegends.com/cdn/9.21.1/img/spell/RivenMartyr.png)    | ![E](https://ddragon.leagueoflegends.com/cdn/9.21.1/img/spell/RivenFeint.png) |![R](https://ddragon.leagueoflegends.com/cdn/9.21.1/img/spell/RivenFengShuiEngine.png)|
 |Golpea 3 veces al enemigo |Stun en area     |   Escudo más dash |Se aumenta el rango de AA |
 |El 3r golpe hace nockUp| Se permite usar durante la q/e | se puede cancelar |Obtienes mas daño y una skillshot|
