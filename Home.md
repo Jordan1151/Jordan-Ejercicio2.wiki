@@ -3,10 +3,9 @@ Welcome to the Jordan-Ejercicio2 wiki!
 <details>
 <summary>¿Que veremos en esta wiki?</summary>
 <br>
-> Mejor personaje de Disneye clasico.
-> Mejor personaje de Dc
-> Mejor personaje de Pokemon
-> Mejor personaje del LoL
-> Mejor personaje del Ow
-
+1. Mejor personaje de Disney
+2. Mejor personaje de Dc
+3. Mejor personaje de Pokemon
+4. Mejor personaje del LoL
+5. Mejor personaje del Ow
 </details>
